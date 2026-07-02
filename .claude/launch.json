@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "lendly-dev",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["cross-env", "NODE_OPTIONS=--no-deprecation", "next", "dev"],
+      "port": 3000,
+      "autoPort": true
+    }
+  ]
+}
